@@ -4,6 +4,7 @@ venv/
 *.venv/
 *venv/
 
+
 # Archivos de entorno y configuración local
 .env
 *.env
